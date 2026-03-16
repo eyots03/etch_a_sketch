@@ -1,0 +1,21 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 368px;
+    height: 368px;
+}
+
+.container div {
+    background-color: aqua;
+    width: 23px;
+    height: 23px;
+}
+
+/* .container div:nth-child(50) {
+    background-color: black;
+} */
