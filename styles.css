@@ -8,12 +8,12 @@
     flex-wrap: wrap;
     width: 368px;
     height: 368px;
+    border: 10px solid black;
 }
 
 .container div {
-    background-color: aqua;
-    width: 23px;
-    height: 23px;
+    width: var(--width, 23px);
+    height: var(--height, 23px);
 }
 
 /* .container div:nth-child(50) {
